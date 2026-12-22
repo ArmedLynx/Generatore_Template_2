@@ -1,4 +1,4 @@
-# Generatore_Template_2
+Generatore_Template_2
 
 Generatore Template ha lo scopo di creare copie di un file di testo (template.txt) nelle quali vengono sostituiti i tag con i valori specificati in un file excel (data.xlsx).
 
